@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const navigationLinks = [
     { label: "الرئيسية", href: "/" },
-    { label: "منتجاتنا", href: "/products" },
+    { label: "منتجاتنا", href: "/#categories" },
     { label: "من نحن", href: "/about" },
     { label: "تواصل معنا", href: "/contact" },
 ];
