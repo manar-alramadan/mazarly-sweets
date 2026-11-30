@@ -1,9 +1,11 @@
+import HeroSection from "../components/home/HeroSection";
+import CategoriesSection from "../components/home/CategoriesSection";
+
 export default function Home() {
-  return (
-      <main className="flex min-h-screen items-center justify-center">
-        <h1 className="text-3xl font-bold">
-          مرحباً بكم في حلويات المازرلي
-        </h1>
-      </main>
-  );
+    return (
+        <main>
+            <HeroSection />
+            <CategoriesSection />
+        </main>
+    );
 }
