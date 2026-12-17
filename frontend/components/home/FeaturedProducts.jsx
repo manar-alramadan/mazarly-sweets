@@ -4,7 +4,7 @@ import Image from "next/image";
 const featuredProducts = [
     {
         id: 1,
-        name: "كوكيز و بيتفورات ",
+        name: "  بيتفورات و كوكيز ",
         description: "طبقات ذهبية مقرمشة محشوة .",
         image: "/images/products/betfor2.jpg",
         price: "—",
@@ -63,9 +63,9 @@ export default function FeaturedProducts() {
             </div>
 
             <div className="featured-products-footer">
-                <Link href="/#categories" className="featured-products-link">
+                <a href="/#categories" className="featured-products-link">
                     استكشف تشكيلتنا
-                </Link>
+                </a>
             </div>
         </section>
     );

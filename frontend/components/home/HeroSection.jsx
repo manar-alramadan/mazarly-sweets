@@ -15,10 +15,10 @@ export default function HeroSection() {
             />
 
             <div className="hero-content">
-                <Link href="/products" className="hero-button">
+                <a href="/#featured-products" className="hero-button">
                     استكشف منتجاتنا
                     <span aria-hidden="true">←</span>
-                </Link>
+                </a>
             </div>
         </section>
     );
