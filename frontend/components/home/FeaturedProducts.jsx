@@ -63,9 +63,9 @@ export default function FeaturedProducts() {
             </div>
 
             <div className="featured-products-footer">
-                <a href="/#categories" className="featured-products-link">
+                <Link href="/#categories" className="featured-products-link">
                     استكشف تشكيلتنا
-                </a>
+                </Link>
             </div>
         </section>
     );

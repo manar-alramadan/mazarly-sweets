@@ -3,6 +3,20 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { products } from "../../../data/products";
 import ProductActions from "../../../components/products/ProductActions";
+
+export function generateStaticParams() {
+    return [
+        { id: "oriental-sweets" },
+        { id: "cakes" },
+        { id: "ice-cream" },
+        { id: "chocolate" },
+        { id: "ashet-al-bulbul" },
+        { id: "mansaf" },
+        { id: "baklava" },
+        { id: "maamoul" },
+        { id: "western-sweets" },
+    ];
+}
 export default async function CategoryPage({ params }) {
     const { id } = await params;
 

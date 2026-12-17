@@ -21,6 +21,7 @@ export function CartProvider({ children }) {
             const savedCart = localStorage.getItem("mazarly-cart");
 
             if (savedCart) {
+                // eslint-disable-next-line react-hooks/set-state-in-effect
                 setCart(JSON.parse(savedCart));
             }
         } catch (error) {
