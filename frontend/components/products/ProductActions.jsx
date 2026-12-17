@@ -11,6 +11,10 @@ export default function ProductActions({ product }) {
     function handleAddToCart() {
         addToCart(product);
         setAdded(true);
+
+        setTimeout(() => {
+            setAdded(false);
+        }, 2000);
     }
 
     const message = `مرحباً، أريد طلب المنتج: ${product.name}
@@ -36,6 +40,12 @@ export default function ProductActions({ product }) {
             >
                 واتساب
             </a>
+
+            {added && (
+                <p className="cart-success-message" role="status">
+                    ✓ تمت إضافة المنتج إلى سلتك بنجاح
+                </p>
+            )}
         </div>
     );
 }

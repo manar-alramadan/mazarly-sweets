@@ -12,7 +12,33 @@ export default function CartPage() {
         removeFromCart,
         updateQuantity,
     } = useCart();
+    const handleWhatsAppOrder = () => {
+        const phone = "963937481961";
 
+        const productsMessage = cart
+            .map((item, index) => {
+                const subtotal = item.price * item.quantity;
+
+                return `${index + 1}. ${item.name}
+الكمية: ${item.quantity}
+السعر: $${item.price} ${item.unit}
+الإجمالي: $${subtotal.toFixed(2)}`;
+            })
+            .join("\n\n");
+
+        const message = `مرحباً، أريد تأكيد الطلب التالي من حلويات المازرلي:
+
+${productsMessage}
+
+--------------------
+الإجمالي الكلي: $${cartTotal.toFixed(2)}
+
+شكراً لكم.`;
+
+        const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+        window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    };
     return (
         <main className="cart-page">
             <div className="cart-heading">
@@ -109,6 +135,13 @@ export default function CartPage() {
                         </div>
 
                         <p>الأسعار بالدولار الأمريكي.</p>
+                        <button
+                            type="button"
+                            className="cart-whatsapp-button"
+                            onClick={handleWhatsAppOrder}
+                        >
+                            إرسال الطلب عبر واتساب
+                        </button>
                     </div>
                 </div>
             )}
