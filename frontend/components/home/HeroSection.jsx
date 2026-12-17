@@ -14,11 +14,10 @@ export default function HeroSection() {
                 className="hero-image"
             />
 
-            <div className="hero-content">
-                <Link href="/products" className="hero-button">
-                    استكشف منتجاتنا
-                    <span aria-hidden="true">←</span>
-                </Link>
+            <div className="hero-content"><Link href="/#featured-products" className="hero-button">
+                استكشف منتجاتنا
+                <span aria-hidden="true">←</span>
+            </Link>
             </div>
         </section>
     );

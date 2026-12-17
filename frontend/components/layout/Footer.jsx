@@ -18,14 +18,14 @@ export default function Footer() {
                 <div className="footer-links">
                     <h3>روابط سريعة</h3>
                     <Link href="/">الرئيسية</Link>
-                    <Link href="/products">منتجاتنا</Link>
-                    <Link href="/about">من نحن</Link>
-                    <Link href="/contact">تواصل معنا</Link>
+                    <Link href="/#categories">منتجاتنا</Link>
+                    <Link href="/#about">من نحن</Link>
+                    <Link href="/#contact">تواصل معنا </Link>
                 </div>
 
                 <div className="footer-contact">
                     <h3>تواصل معنا</h3>
-                    <p>الموقع: منبج</p>
+                    <p>الموقع: منبج، طريق حلب، جانب دوار السفينة</p>
                     <p>يسعدنا استقبال استفساراتكم وطلباتكم.</p>
                 </div>
 

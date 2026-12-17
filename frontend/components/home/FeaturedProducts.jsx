@@ -4,7 +4,7 @@ import Image from "next/image";
 const featuredProducts = [
     {
         id: 1,
-        name: "كوكيز و بيتفورات ",
+        name: "  بيتفورات و كوكيز ",
         description: "طبقات ذهبية مقرمشة محشوة .",
         image: "/images/products/betfor2.jpg",
         price: "—",

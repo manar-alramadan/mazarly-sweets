@@ -3,17 +3,17 @@
 
 import { useState } from "react";
 import Link from "next/link";
-
+import { useCart } from "../../context/CartContext";
 const navigationLinks = [
     { label: "الرئيسية", href: "/" },
     { label: "منتجاتنا", href: "/#categories" },
-    { label: "من نحن", href: "/about" },
-    { label: "تواصل معنا", href: "/contact" },
+    { label: "من نحن", href: "/#about" },
+    { label: "تواصل معنا", href: "/#contact" },
 ];
 
 export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-
+    const { cartCount } = useCart();
     return (
         <header className="navbar">
             <div className="container navbar-container">
@@ -64,6 +64,8 @@ export default function Navbar() {
                             <circle cx="19" cy="21" r="1" />
                         </svg>
                         <span>السلة</span>
+                        <span className="cart-count">{cartCount}
+                        </span>
                     </Link>
 
                     <button

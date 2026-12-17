@@ -4,13 +4,13 @@ const categories = [
 
     {
         id: "oriental-sweets",
-        name: "الحلويات الشرقية",
+        name: "حلو عربي",
         number: "07",
         image: "/images/categories/easternsweets.jpg",
     },
     {
         id: "cakes",
-        name: "الكيك والتورت",
+        name: "الكيك",
         number: "1",
         image: "/images/categories/cakes.jpg",
     },
@@ -52,7 +52,7 @@ const categories = [
     },
     {
         id: "western-sweets",
-        name: "الحلويات الغربية",
+        name: "حلو غربي",
         number: "5",
         image: "/images/categories/western-sweets.jpg",
     },
@@ -75,7 +75,7 @@ export default function CategoriesSection() {
                 {categories.map((category) => (
                     <Link
                         key={category.id}
-                        href={`/products?category=${category.id}`}
+                        href={`/categories/${category.id}`}
                         className="category-card"
                         style={{ backgroundImage: `url(${category.image})` }}
                     >
